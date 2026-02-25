@@ -20,7 +20,7 @@ const belvisoTestimonials = [
     text:
       "My skin texture improved in just a few sessions. Professional setup and excellent aftercare guidance.",
     image: "/placeholder.svg",
-    meta: "Thalassery • Dec 2024",
+    meta: "Thalassery • Dec 2025",
   },
   {
     name: "Maya P.",
@@ -29,7 +29,7 @@ const belvisoTestimonials = [
     text:
       "I've trusted the clinic for years. Adding Belviso was the best decision—complete care in one place.",
     image: "/placeholder.svg",
-    meta: "Thalassery • Nov 2024",
+    meta: "Thalassery • Nov 2025",
   },
   {
     name: "Arun V.",
@@ -38,7 +38,7 @@ const belvisoTestimonials = [
     text:
       "Warm, reassuring team. Procedures were explained thoroughly and done with utmost hygiene.",
     image: "/placeholder.svg",
-    meta: "Thalassery • Oct 2024",
+    meta: "Thalassery • Oct 2025",
   },
   {
     name: "Neha D.",
@@ -47,7 +47,7 @@ const belvisoTestimonials = [
     text:
       "Noticeable lift and glow after RF tightening and PRP. Confidence boost is real!",
     image: "/placeholder.svg",
-    meta: "Thalassery • Sep 2024",
+    meta: "Thalassery • Sep 2025",
   },
 ]
 
