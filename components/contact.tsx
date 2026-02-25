@@ -290,8 +290,8 @@ export default function Contact() {
                     <MapPin className="text-primary" size={24} />
                   </div>
                   <div>
-                    <p className="text-xs text-muted-foreground">Main Branch</p>
-                    <p className="font-bold text-foreground text-sm">Thalassery</p>
+                    <p className="text-xs text-muted-foreground">Address</p>
+                    <p className="font-bold text-foreground text-sm">Thangal palace, AVK Nair Road, Pilakool, Thalassery, Kerala 670101</p>
                   </div>
                 </div>
               </div>
@@ -306,7 +306,7 @@ export default function Contact() {
                   </p>
                   <p className="flex justify-between hover:translate-x-1 transition-transform cursor-pointer">
                     <span className="text-muted-foreground">Sunday:</span>{" "}
-                    <span className="font-semibold text-green-600">Closed</span>
+                    <span className="font-semibold">9:00 AM - 7:00 PM</span>
                   </p>
                   <p className="flex justify-between hover:translate-x-1 transition-transform cursor-pointer">
                     <span className="text-muted-foreground">Status:</span>{" "}
@@ -324,7 +324,7 @@ export default function Contact() {
           <div className="flex items-center justify-between mb-4">
             <h3 className="text-2xl font-bold text-foreground">Our Location</h3>
             <a
-              href="https://maps.app.goo.gl/AgrZXaPA6diNoB7T8"
+              href="https://www.google.com/maps/place/Ghosh%27s+dental+studio+and+Belviso+facial+cosmetic+centre/data=!4m7!3m6!1s0x3ba4277cb1189f07:0xc73bdc760d7ca69e!8m2!3d11.7470596!4d75.4951709!16s%2Fg%2F11mcq59mqh!19sChIJB58YsXwnpDsRnqZ8DX"
               target="_blank"
               rel="noopener noreferrer"
               className="inline-flex items-center gap-2 px-4 py-2 bg-primary text-white rounded-lg hover:bg-primary/90 transition-all hover:scale-105"
@@ -335,7 +335,7 @@ export default function Contact() {
           </div>
           <div className="rounded-xl overflow-hidden shadow-lg hover:shadow-xl transition-shadow">
             <iframe
-              src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3909.8956482932546!2d75.5193!3d11.7469!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3ba65cccc5c5c5d%3A0x5c5c5c5c5c5c5c5c!2sThalassery%2C%20Kerala!5e0!3m2!1sen!2sin!4v1234567890"
+              src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3909.8777919662073!2d75.49517!3d11.7470596!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3ba4277cb1189f07%3A0xc73bdc760d7ca69e!2sGhosh%27s%20dental%20studio%20and%20Belviso%20facial%20cosmetic%20centre!5e0!3m2!1sen!2sin!4v1708962480"
               width="100%"
               height="450"
               style={{ border: 0 }}

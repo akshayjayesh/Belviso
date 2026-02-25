@@ -161,6 +161,21 @@ export default function Footer() {
             </a>
           </div>
         </div>
+
+        {/* Developer Credit */}
+        <div className="border-t border-white/10 mt-8 pt-6 text-center">
+          <p className="text-sm text-gray-400">
+            Developed by{" "}
+            <a
+              href="https://kozker.com/"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="text-primary hover:text-white transition-colors underline hover:no-underline"
+            >
+              Kozker Tech
+            </a>
+          </p>
+        </div>
       </div>
     </footer>
   )
