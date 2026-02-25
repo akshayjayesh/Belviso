@@ -290,8 +290,8 @@ export default function Contact() {
                     <MapPin className="text-primary" size={24} />
                   </div>
                   <div>
-                    <p className="text-xs text-muted-foreground">Main Branch</p>
-                    <p className="font-bold text-foreground text-sm">Thalassery</p>
+                    <p className="text-xs text-muted-foreground">Address</p>
+                    <p className="font-bold text-foreground text-sm">Thangal palace, AVK Nair Road, Pilakool, Thalassery, Kerala 670101</p>
                   </div>
                 </div>
               </div>
